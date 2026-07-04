@@ -1,4 +1,4 @@
-# Python Calculator
+# Python Simple Calculator
 
 A simple calculator built using Python.
 
@@ -10,7 +10,8 @@ A simple calculator built using Python.
 - Prevents division by zero
 
 ## Technologies Used
-- Python
+- Python'
+  
 
 ## Author
 Mohammed Ismail Khan
